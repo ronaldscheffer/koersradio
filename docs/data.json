@@ -1,6 +1,482 @@
 {
- "updated": "2026-12-04T16:33:32.437Z",
+ "updated": "2026-12-04T23:37:10.616Z",
  "groups": [
+  {
+   "id": "ec52cb10d2f2",
+   "t": "El Tour de Francia 2028 vuelve a casa con una clásica y 27 kilómetros de 'sterrato'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T22:00:21.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/04/tour-francia-2028-vuelve-casa-clasica-27-kilometros-sterrato.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "a8639c740a3a",
+   "t": "Sierra Buttes Trail Stewardship Pauses 2027 Downieville Classic To Prioritize Trail Projects",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T21:37:31.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/sbts-pauses-2027-downieville-classic-to-prioritize-trail-projects/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "3e4831ac4e04",
+   "t": "Gil Gelders breaks contract at Soudal-Quickstep with 'other opportunities'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T21:18:58.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/transfers/gil-gelders-breaks-contract-at-soudal-quickstep-with-other-opportunities/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "d20985fed020",
+   "t": "Luto en el ciclismo por la muerte de Alberto Mínguez, de 36 años, en un accidente de tráfico",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T20:46:08.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/04/luto-ciclismo-muerte-alberto-minguez-36-anos-accidente-trafico.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "25b9ce52c66d",
+   "t": "National Cyclo-cross Championships head to Kerdiffstown Park in January",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T20:31:19.000Z",
+   "sources": [
+    {
+     "n": "Irish Cycling News",
+     "u": "https://www.irishcyclingnews.com/national-cyclo-cross-championships-head-to-kerdiffstown-park-in-january/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "2b1a426c1c7a",
+   "t": "Tour-Start 2028: Für Sprinter, Puncheure und Gravel-Experten",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T20:08:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\r\n      http://www.radsport-news.com/sport/sportnews_147441.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "2c549657bc7e",
+   "t": "FABIO ARU, NEL 2027 NUOVA COLLABORAZIONE CON PISSEI. «RAGAZZI, NON SMETTETE MAI DI… FORMARVI! SOPRATTUTTO LE LINGUE»",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T19:50:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/04/1796399812/fabio-aru-pissei-prime-cycling-manager-award-2026",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "7971b044c067",
+   "t": "Paret-Peintre an Lymphdrüsenkrebs erkrankt",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T19:46:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\r\n      http://www.radsport-news.com/sport/sportnews_147440.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "12fa74fdbea8",
+   "t": "Pogacar: Saisonstart voraussichtlich bei UAE Tour",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T19:30:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\r\n      http://www.radsport-news.com/sport/sportnews_147439.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "b221bc75caff",
+   "t": "Why is Nike making a cycling comeback?",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T19:13:43.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/why-is-nike-making-a-cycling-comeback/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "cacfda423fa4",
+   "t": "Scope’s Limited Edition Artech 6 Wheels Are Hand-Painted with an Ultra-Premium Price Tag",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T18:59:30.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/scopes-limited-edition-artech-6-wheels-are-hand-painted-with-an-ultra-premium-price-tag/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "be3a0e80f30d",
+   "t": "How to watch the Sinterklaascross Superprestige race",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T18:50:51.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/ruddervoorde-supreprestige-preview-sinterklaascross-set-for-a-festive-showdown/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "9a6c1076214f",
+   "t": "Downieville Classic, the mountain biker’s mountain bike race, on hold for 2027",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T18:50:35.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/downieville-classic-the-mountain-bikers-mountain-bike-race-on-hold-for-2027/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "4a75a3274af7",
+   "t": "MTB-sporten i frit fald: - Det er sølle",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T18:11:43.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/mtb-sporten-i-frit-fald-det-er-soelle/11375268",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "f7531f216f57",
+   "t": "How Ignoring a Pacing Plan Turns a Zwift Everest Into 10 Hours, 52 Minutes of Misery",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:58:50.000Z",
+   "sources": [
+    {
+     "n": "Velo",
+     "u": "https://velo.outsideonline.com/road/road-gear/velo-podcast-zwift-everest-gearboxes-narrow-bars/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "8e843e657dad",
+   "t": "'Doping has not disappeared from the peloton' - MPCC counter Tadej Pogačar's claims",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:51:32.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "f089a0b5070d",
+   "t": "Voor elk wat wils: Grand Départ Tour de France 2028 belooft meteen spektakel met grindwegen, heuvel- én sprintersetappe: \"Luik-Bastenaken-Luik waardig\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:40:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/wielrennen/voor-elk-wat-wils-grand-depart-tour-de-france-2028-belooft-meteen-spektakel-met-grindwegen-heuvel-en-sprintersetappe-luik-bastenaken-luik-waardig~a98ef736/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "213b68a2d655",
+   "t": "Who's the best on the US men's criterium circuit? It depends.",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:36:50.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/whos-the-best-on-the-us-mens-criterium-circuit-it-depends/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "7603ec513781",
+   "t": "Dopage : les « zones grises » dans le viseur du MPCC",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:33:44.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/dopage-les-zones-grises-dans-le-viseur-du-mpcc/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
+   "id": "7036cbbf5cdf",
+   "t": "Holm peger på Vingegaard-outfit som årets bommert",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:24:04.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/holm-peger-paa-vingegaard-outfit-som-aarets-bommert/11375233",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "c69ff8e74bde",
+   "t": "How one fan built the ‘Cycling Iceberg’ – an archive of the sport’s most obscure moments",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:21:01.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/racing/how-one-fan-built-the-cycling-iceberg-an-archive-of-the-sports-most-obscure-moments/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "17f45c8777bd",
+   "t": "Lucinda Brand niet langer de duurste, Zoe Bäckstedt verdubbelt haar miljoenenwaarde in Wielerflits Fantasy Game",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:10:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/lucinda-brand-niet-langer-de-duurste-zoe-backstedt-verdubbelt-haar-miljoenenwaarde-in-wielerflits-fantasy-game/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "d4ad38122911",
+   "t": "This 32-Inch Carbon Gravel Bike Clears 60 mm Tires and Starts at 7 kg",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:08:47.000Z",
+   "sources": [
+    {
+     "n": "Velo",
+     "u": "https://velo.outsideonline.com/gravel/gravel-gear/stoll-bike-ahead-g32-superfast-32-inch-gravel-bike/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "1ef788e01123",
+   "t": "“Blijkbaar kan het elk moment iedereen overkomen”: hoe lymfeklierkanker Aurélien Paret-Peintre ook bij ploegmaats hard binnenkwam",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:08:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/wielrennen/blijkbaar-kan-het-elk-moment-iedereen-overkomen-hoe-lymfeklierkanker-aurelien-paret-peintre-ook-bij-ploegmaats-hard-binnenkwam~a4672650/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "b810d28b8189",
+   "t": "'I had earned the sunset that day' – Reigning US junior men's cyclo-cross champion lands podium for EuroCrossAcademy at VAMberg",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:00:02.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/blogs/severin-mccarter/i-had-earned-the-sunset-that-day-reigning-us-junior-mens-cyclo-cross-champion-lands-podium-for-eurocrossacademy-at-vamberg/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "fe7a8eb3a055",
+   "t": "Peaty’s Holeshot Mini Stokes Electric Inflator War with Bigger, Serviceable Battery: Review",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T17:00:00.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/peatys-holeshot-mini-stokes-electric-inflator-war-with-bigger-serviceable-battery-review/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "cab685389404",
+   "t": "Pogacar ya tiene fecha para su regreso en carrera oficial tras el accidente que le apartó de LaVuelta",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:59:54.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/04/pogacar-fecha-regreso-carrera-oficial-accidente-le-aparto-lavuelta.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "b98ed4c86e31",
+   "t": "Bochorno en la Vuelta al Biobío: un atasco de coches y una meta que se mueve",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:55:58.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/04/bochorno-vuelta-biobio-atasco-coches-meta-mueve.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "936cf9ab8c25",
+   "t": "Great news for Vancouver cyclists as city eyes 100 km of bike lanes",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:50:22.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/great-news-for-vancouver-cyclists-as-city-eyes-100-km-of-bike-lanes/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "2c313b31006c",
+   "t": "Dit moet je weten over het WK E-Sports van 5 december",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:48:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/dit-moet-je-weten-over-het-wk-e-sports-van-5-december/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "bd47f9ec7359",
+   "t": "Rædselsår for Gaudu: - Jeg var fuldstændig udmattet",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:39:08.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/raedselsaar-for-gaudu-jeg-var-fuldstaendig-udmattet/11375165",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "f6b6ad345d5d",
+   "t": "Rating every men’s WorldTour team’s 2026/2027 transfer window",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:38:08.000Z",
+   "sources": [
+    {
+     "n": "Cyclist (cyclist.co.uk)",
+     "u": "https://www.cyclist.co.uk/in-depth/rating-every-mens-worldtour-teams-2026-2027-transfer-window",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "48a4873e1ebf",
+   "t": "'I just had one day where everything came together' – Brandon McNulty remains modest about winning World Championships, but it represents a triumph of developing US culture",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:36:04.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-just-had-one-day-where-everything-came-together-brandon-mcnulty-remains-modest-about-winning-world-championships-but-it-represents-a-triumph-of-developing-us-culture/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "3abd964ca9a0",
+   "t": "'I sometimes felt there was a lack of listening' – David Gaudu says Groupama-FDJ United team didn't understand 'severe fatigue' which held him back in 2026",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T16:29:31.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
+     "l": "en"
+    }
+   ]
+  },
   {
    "id": "88c703a990b3",
    "t": "Mirrors of Cycling",
@@ -58,6 +534,20 @@
    ]
   },
   {
+   "id": "be44d09022de",
+   "t": "Gravel and a nod to Loulou: Tour de France start for 2028 announced",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T15:20:50.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/gravel-and-a-nod-to-loulou-tour-de-france-start-for-2028-announced/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "fced28b87654",
    "t": "Ride the Causeway, Finish With a Pint at Bikes & Beers Tampa",
    "s": "",
@@ -96,6 +586,20 @@
      "n": "Wielerflits",
      "u": "https://www.wielerflits.nl/nieuws/kopman-in-giro-of-vuelta-of-met-pogacar-naar-de-tour-de-keuze-is-aan-isaac-del-toro/",
      "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "496c353b470e",
+   "t": "Canyon adds $9,500 Spectral:ON CF8 AXS with full Avinox M2S system",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T15:00:56.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/canyon-adds-9500-spectralon-cf8-axs-with-full-avinox-m2s-system/",
+     "l": "en"
     }
    ]
   },
@@ -184,6 +688,34 @@
    ]
   },
   {
+   "id": "f3848b371da6",
+   "t": "Grand Départ Tour de France 2028 : à travers coteaux et chemins",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T14:10:40.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/courses/tour-de-france/grand-depart-tour-de-france-2028-a-travers-coteaux-et-chemins/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
+   "id": "e72435778c57",
+   "t": "How GAB707 captured Hardline and Rampage like never before",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T14:01:47.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/how-gab707-captured-hardline-and-rampage-like-never-before/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "46a412be6fa5",
    "t": "TOUR DE FRANCE 2028, SARA' UN GRAND DEPART... CHAMPAGNE. GALLERY",
    "s": "",
@@ -263,6 +795,20 @@
     {
      "n": "Wielerflits",
      "u": "https://www.wielerflits.nl/nieuws/nederlands-kampioenschap-op-de-weg-2027-wordt-eerbetoon-aan-iconische-elfstedentocht/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "890422558a40",
+   "t": "NK wielrennen 2027 naar Leeuwarden, ter eerbetoon aan iconische Elfstedentocht",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T13:30:09.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/nk-wielrennen-2027-naar-leeuwarden-ter-eerbetoon-aan-iconische-elfstedentocht/",
      "l": "nl"
     }
    ]
@@ -408,6 +954,20 @@
    ]
   },
   {
+   "id": "7f86197092f2",
+   "t": "Aurélien Paret-Peintre diagnosed with cancer",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T11:56:42.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/aurelien-paret-peintre-diagnosed-with-cancer/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "9b9f11c7279f",
    "t": "Bizarre taferelen in finale Chileense wielerkoers: Vast in een file en en chaos bij de finishlijn",
    "s": "",
@@ -431,6 +991,20 @@
     {
      "n": "Cyclist (cyclist.co.uk)",
      "u": "https://www.cyclist.co.uk/news/ortlieb-tidura",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "3a04f0c77b0c",
+   "t": "Elinor Barker announces early retirement",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T11:34:16.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/elinor-barker-announces-early-retirement/",
      "l": "en"
     }
    ]
@@ -492,6 +1066,20 @@
    ]
   },
   {
+   "id": "f10c29d15746",
+   "t": "Noemi Rüegg extends with EF Education through 2029",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T11:01:34.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/noemi-ruegg-extends-with-ef-education-through-2029/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "c40a8b25aa61",
    "t": "LAUF. BC-R, LA BICI DA STRADA AERO NATA PER STUPIRE",
    "s": "",
@@ -548,6 +1136,20 @@
    ]
   },
   {
+   "id": "dfdcb541a84c",
+   "t": "Aurélien Paret-Peintre diagnosed with lymphoma",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T10:39:25.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/aurelien-paret-peintre-diagnosed-with-lymphoma/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "07d4c3ca69d6",
    "t": "Aurélien Paret-Peintre lijdt aan lymfeklierkanker: \"Wil zo snel mogelijk terugkeren in het peloton\"",
    "s": "",
@@ -558,6 +1160,20 @@
      "n": "Wielerflits",
      "u": "https://www.wielerflits.nl/nieuws/aurelien-paret-peintre-lijdt-aan-lymfeklierkanker-behandeling-meteen-opgestart/",
      "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "d79eccd63e27",
+   "t": "Aurélien Paret-Peintre touché par un cancer",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T10:33:35.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/aurelien-paret-peintre-revele-lymphone/",
+     "l": "fr"
     }
    ]
   },
@@ -702,6 +1318,20 @@
    ]
   },
   {
+   "id": "544f8d0a7f70",
+   "t": "Percuté par une voiture, Ben O’Connor souffre d’une fracture du pied",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T09:26:39.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/ben-oconnor-accident-fracture-pied/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
    "id": "62691057668c",
    "t": "Meervoudig wereldkampioene Elinor Barker moet vroeger dan gehoopt stoppen met koersen",
    "s": "",
@@ -730,6 +1360,20 @@
    ]
   },
   {
+   "id": "72c5ab6bc8d7",
+   "t": "NOVO19 reconduit la diffusion des FDJ UNITED Series en 2027",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T08:58:46.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/novo19-reconduit-la-diffusion-des-fdj-united-series-en-2027/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
    "id": "6238153eac03",
    "t": "Absurd kaos i UCI-løb: Målstreg rykket midt i spurten",
    "s": "",
@@ -740,6 +1384,20 @@
      "n": "Feltet.dk",
      "u": "https://feltet.dk/landevej/absurd-kaos-i-uci-loeb-maalstreg-rykket-midt-i-spurten/11374515",
      "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "47e12f904a34",
+   "t": "Spin Cycle: Disturbing the peace",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-04T08:31:39.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/spin-cycle-disturbing-the-peace/",
+     "l": "en"
     }
    ]
   },
@@ -1150,6 +1808,20 @@
    ]
   },
   {
+   "id": "e52f29027c5d",
+   "t": "Who is left at Orbea FMD Racing?",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T20:15:19.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/who-is-left-at-orbea-fmd-racing/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "6e1dfba1f763",
    "t": "Sven Nys vanavond in De Slimste Mens ter Wereld: “Denk dat Thibau het beter zou doen\"",
    "s": "",
@@ -1229,6 +1901,34 @@
     {
      "n": "Bikerumor",
      "u": "https://bikerumor.com/open-cycle-lowers-cost-of-complete-up-2-0-bikes-with-pre-selected-build-kits/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "ce211f857877",
+   "t": "I tried spinning, and it sort of sucks, but it’s good for cyclists",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T19:14:44.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/i-tried-spinning-and-it-sort-of-sucks-but-its-good-for-cyclists/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "9a511cb28729",
+   "t": "Why this Canadian feels she can ride around the world faster than anyone ever has",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T18:58:45.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/cycling-magazine-podcast/why-this-canadian-feels-she-can-ride-around-the-world-faster-than-anyone-ever-has/",
      "l": "en"
     }
    ]
@@ -1314,6 +2014,20 @@
      "n": "Radsport-News",
      "u": "\r\n      http://www.radsport-news.com/sport/sportnews_147436.htm",
      "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "6a0f66e41245",
+   "t": "Beyond racing: Jenn Jackson and Catharine Pendrel tell the story of their shared legacy",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T18:03:31.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/beyond-racing-jenn-jackson-and-catharine-pendrel-tell-the-story-of-their-shared-legacy/",
+     "l": "en"
     }
    ]
   },
@@ -2046,6 +2760,20 @@
    ]
   },
   {
+   "id": "751a95cd9ed7",
+   "t": "Tour de France 2027 : Un prix pour récompenser les meilleurs français sur chaque étape",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T10:30:23.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/tour-de-france-2027-un-prix-pour-recompenser-les-meilleurs-francais-sur-chaque-etape/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
    "id": "eaf666b10a6b",
    "t": "Vittoria Mezcal and Peyote XC Race Now Available in Higher-Volume 29” x 2.6” Size",
    "s": "",
@@ -2200,6 +2928,20 @@
    ]
   },
   {
+   "id": "df61badf9e85",
+   "t": "Merlier: - Jeg kan ikke lide Grand Tours",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T08:38:10.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/merlier-jeg-kan-ikke-lide-grand-tours/11373453",
+     "l": "da"
+    }
+   ]
+  },
+  {
    "id": "76330ac618d6",
    "t": "ADDIO A RAFAEL INFANTINO, L'EX PROF COLOMBIANO AVEVA SOLO 42 ANNI",
    "s": "",
@@ -2266,6 +3008,20 @@
      "n": "Marca Ciclismo",
      "u": "https://www.marca.com/ciclismo/2026/12/03/nairo-quintana-marta-ortega-raul-garcia-pierna-luis-pozo-premios-gregarious-2026.html",
      "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "b561fcbf1e9a",
+   "t": "Bekræftet: Malmberg forlænger på Swatt Club",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-03T08:19:32.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/bekraeftet-malmberg-forlaenger-paa-swatt-club/11373426",
+     "l": "da"
     }
    ]
   },
@@ -2518,258 +3274,6 @@
      "n": "Escape Collective",
      "u": "https://escapecollective.com/shimano-ceo-and-chairman-yozo-shimano-passes/",
      "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "e03b81ade490",
-   "t": "Sour Releases the Ghost Train, a 32-inch Steel Race Machine",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T23:25:58.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/gravel/gravel-gear/sour-32-inch-ghost-train/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "856841961da7",
-   "t": "“Hopelijk is het een indicatie voor z’n wegseizoen”: nieuwe sportieve baas laat licht schijnen op dominantie Thibau Nys in het veld",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T21:00:00.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/wielrennen/hopelijk-is-het-een-indicatie-voor-zn-wegseizoen-nieuwe-sportieve-baas-laat-licht-schijnen-op-dominantie-thibau-nys-in-het-veld~a98ef736/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "06797672597d",
-   "t": "Review: Velocio’s TRAIL Merino Long-Sleeve and Air Pullover are Both Great Options for Cool Rides",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T20:48:00.000Z",
-   "sources": [
-    {
-     "n": "Bikerumor",
-     "u": "https://bikerumor.com/review-velocios-trail-merino-long-sleeve-and-air-pullover-are-both-great-options-for-cool-rides/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "22fc7f20b142",
-   "t": "These Are the 100 Races That Define the 2027 US Gravel Calendar",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T20:42:04.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/gravel/gravel-gear/2027-us-gravel-cycling-calendar/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "73a52ab11484",
-   "t": "Mathieu van der Poel road? Dwars door Vlaanderen organisers to name cobbled sector after record holder in 2027",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T20:19:05.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-road-dwars-door-vlaanderen-organisers-to-name-cobbled-sector-after-record-holder-in-2027/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "d2fc11c459eb",
-   "t": "Mathis Azzaro’s rollercoaster season taught him to listen to himself",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T18:08:15.000Z",
-   "sources": [
-    {
-     "n": "Escape Collective",
-     "u": "https://escapecollective.com/mathis-azzaros-rollercoaster-season-taught-him-to-listen-to-himself/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "0b32f7008c1b",
-   "t": "Moving on up: The science taking altitude-training to new heights",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:57:42.000Z",
-   "sources": [
-    {
-     "n": "Cyclist (cyclist.co.uk)",
-     "u": "https://www.cyclist.co.uk/in-depth/altitude-training-3000-metres",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "e6c233f88753",
-   "t": "Tadej Pogacar en Isaac Del Toro zien dat UAE Emirates XRG verzwakt uit de transferperiode komt",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:52:02.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/tadej-pogacar-en-isaac-del-toro-zien-dat-uae-emirates-xrg-verzwakt-uit-de-transferperiode-komt/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "55cf386f54e9",
-   "t": "ECCO IL TOUR OF THE ALPS 2027: DALLA VAL DI NON A LIENZ SARÀ IL CONSUETO SPETTACOLO",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:50:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/02/1796209798/tour-alps-2027-percorso-tappe",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "2d29cbc14cfb",
-   "t": "Zes dingen die je moet weten over de WielerZesdaagse Rotterdam",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:30:05.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/zes-dingen-die-je-moet-weten-over-de-wielerzesdaagse-rotterdam/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "806c08be46df",
-   "t": "El Garbí dictará sentencia en la Clàssica Camp de Morvedre 2027 con una triple ascensión",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:18:37.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/02/garbi-dictara-sentencia-classica-camp-morvedre-2027-triple-ascension.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "6cc90b7f2e94",
-   "t": "Van Rode Duivel naar fietsfanaat, Geert De Vlieger doet niets liever dan fietsen",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:16:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/van-rode-duivel-naar-fietsfanaat-geert-de-vlieger-doet-niets-liever-dan-fietsen/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "d6203d148d46",
-   "t": "\"Cyclists go home\": pintadas y chinchetas contra su masiva presencia en un puerto alicantino",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:05:26.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/02/cyclists-go-home-pintadas-chinchetas-masiva-presencia-puerto-alicantino.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "c8ae0c2267c4",
-   "t": "Jarno Widar, Afonso Eulálio en Davide Piganzoli beleefden hun doorbraak en kleurden wielerjaar 2026",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T17:00:07.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/jarno-widar-afonso-eulalio-en-davide-piganzoli-beleefden-hun-doorbraak-en-kleurden-wielerjaar-2026/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "49e18def514f",
-   "t": "Demi Vollering sluit niet uit dat ze in 2027 zal debuteren in Parijs-Roubaix",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T16:57:34.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/demi-vollering-sluit-niet-uit-dat-ze-in-2027-zal-debuteren-in-parijs-roubaix/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "550466dcbc51",
-   "t": "'Cyclists go home': Graffiti and tacks reportedly found on Coll de Rates ahead of offseason training camps",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T16:52:53.000Z",
-   "sources": [
-    {
-     "n": "Escape Collective",
-     "u": "https://escapecollective.com/cyclists-go-home-graffiti-and-tacks-reportedly-found-on-coll-de-rates-ahead-of-offseason-training-camps/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "3bc051b57bcf",
-   "t": "Decathlon CMA CGM slaat grote slag met langer vastleggen toptalent Aubin Sparfel",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T16:35:13.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/decathlon-cma-slaat-grote-slag-met-langer-vastleggen-toptalent-aubin-sparfel/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "0426c3525950",
-   "t": "PIGANZOLI SHOW, IL SUO PRIMO ANNO ALLA VISMA DIVENTA UN DOCUMENTARIO. VIDEO",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-02T16:34:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/02/1796229661/davide-piganzoli-visma-lease-a-bike-documentario-giro-italia-tour-de-france",
-     "l": "it"
     }
    ]
   }
