@@ -1,6 +1,706 @@
 {
- "updated": "2026-12-25T21:47:07.301Z",
+ "updated": "2026-12-26T14:35:54.735Z",
  "groups": [
+  {
+   "id": "85e4330139f6",
+   "t": "LIVE. Met de nodige moeite: Wout van Aert knokt zich terug, Thibau Nys gaat stevig tekeer op kop van groepje met ook Mathieu van der Poel",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T14:30:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/veldrijden/live-met-de-nodige-moeite-wout-van-aert-knokt-zich-terug-thibau-nys-gaat-stevig-tekeer-op-kop-van-groepje-met-ook-mathieu-van-der-poel~a7edf750/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "05550ec95875",
+   "t": "26 vragen over 2026: Test je kennis in een quiz over het voorbije wielerjaar!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T14:26:04.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/26-vragen-over-wielerjaar-2026-wat-weet-jij-nog-over-het-voorbije-seizoen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "2f64ceefcce0",
+   "t": "Sara Casasola soleert naar zege in Gavere: “Was bang dat ik in de slotronden zou ontploffen”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T14:19:51.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/sara-casasola-soleert-naar-zege-in-gavere-was-bang-dat-ik-in-de-slotronden-zou-ontploffen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "4c04cfcccf4e",
+   "t": "World Cup Gavere: Another cyclo-cross masterclass nets Sara Casasola fifth straight victory, increases series overall lead",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:56:51.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "03b68bae3309",
+   "t": "Voorbeschouwing: Wereldbeker Gavere 2026 - Van der Poel en Van Aert kleuren beste deelnemersveld van de winter",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:50:08.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/voorbeschouwing-wereldbeker-gavere-2026-van-der-poel-en-van-aert-kleuren-beste-deelnemersveld-van-de-winter/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "d1ee888fb0db",
+   "t": "Casasola deklassiert in Gavere die Konkurrenz",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:48:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147590.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "2ee19622abd3",
+   "t": "World Cup leader Casasola dominates Boxing Day round in Gavere",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:45:10.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/cyclocross/world-cup-leader-casasola-dominates-boxing-day-round-in-gavere/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "c9f24758be4e",
+   "t": "Cross-live: Nu skal giganterne dyste mod hinanden!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:45:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/cross/cross-live-nu-skal-giganterne-dyste-mod-hinanden/11383248",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "7f789122b69e",
+   "t": "Oppermachtige Sara Casasola heerst van start tot finish in Gavere, Bäckstedt wint strijd om tweede plaats",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:41:32.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/oppermachtige-sara-casasola-heerst-van-start-tot-finish-in-gavere-backstedt-wint-strijd-om-tweede-plaats/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "fa3fd00e5576",
+   "t": "Casasola domineert wereldbekerveldrit in Gavere van start tot finish",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:41:07.000Z",
+   "sources": [
+    {
+     "n": "NOS Wielrennen",
+     "u": "https://nos.nl/l/2645407",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "2b72004bf729",
+   "t": "Ny magtdemonstration af Casasola",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:38:46.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/cross/ny-magtdemonstration-af-casasola/11394772",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "a9d8ecbce885",
+   "t": "GAVERE. CASASOLA, LA STORIA INFINITA: QUINTA VITTORIA CONSECUTIVA IN COPPA DEL MONDO",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:35:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798291714/ciclocross-sara-casasola-coppa-del-mondo-donne-ciclismo-italiano-gavere",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "8f1b8825f429",
+   "t": "Wout van Aert hoopt langer mee te kunnen in Gavere: “Hij heeft de sleutel in handen”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:29:38.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/wout-van-aert-hoopt-langer-mee-te-kunnen-in-gavere-hij-heeft-de-sleutel-in-handen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "73aa2f0bf025",
+   "t": "Mathieu van der Poel verwacht ander duel met Van Aert in Gavere: “Moeilijker om het verschil te maken”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:13:50.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/mathieu-van-der-poel-verwacht-ander-duel-met-van-aert-in-gavere-moeilijker-om-het-verschil-te-maken/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "55eeef4a264b",
+   "t": "Crossende Gianni Vermeersch gaat voorjaar met Remco Evenepoel anders in: \"Maar doel blijft hetzelfde\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T13:04:02.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/crossende-gianni-vermeersch-gaat-voorjaar-met-remco-evenepoel-anders-in-maar-doel-blijft-hetzelfde/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "e6980de46be1",
+   "t": "Vuelta-darling skal jagte overraskelse i Giroen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:58:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/vuelta-darling-skal-jagte-overraskelse-i-giroen/11394757",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "df8f9a4dc17d",
+   "t": "Momparler: “Estamos en el mejor momento del ciclismo y el propio ciclismo se lo puede cargar”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:34:55.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/26/momparler-mejor-momento-ciclismo-propio-ciclismo-cargar.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "fcbb7c365b6b",
+   "t": "Tibor Del Grosso hoopt op herhaling van vorig jaar in Gavere: “Maar het startveld is sterk”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:30:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/tibor-del-grosso-hoopt-op-herhaling-van-vorig-jaar-in-gavere-maar-het-startveld-is-sterk/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "ee6892ce8c37",
+   "t": "Morgado erkender fejl efter skuffende sæson",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:24:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/morgado-erkender-fejl-efter-skuffende-saeson/11394749",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "2346b2d1872c",
+   "t": "Paul Seixas, deportista francés del año para L'Équipe: Mbappé, noveno",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:12:50.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/26/paul-seixas-deportista-frances-ano-l-equipe-mbappe-noveno.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "95f51652cee6",
+   "t": "Alpe d'Huez en Mont Ventoux: test jouw kennis met deze wielerpuzzel!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:00:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/alpe-d-huez-en-mont-ventoux-test-jouw-kennis-met-deze-wielerpuzzel/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "a244f7e6bb75",
+   "t": "L'EQUIPE. SEIXAS E' IL CAMPIONE DEI CAMPIONI FRANCESE PER IL 2026",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T12:00:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798292566/paul-seixas-campioni-dei-campioni-l-A�quipe-giro-lombardia",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "ef66922f7319",
+   "t": "Klassikerkonge fortryder ikke doping",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T11:54:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/klassikerkonge-fortryder-ikke-doping/11394739",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "ccccb2c2ac4b",
+   "t": "La batalla de Freire por salir de prisión y el dilema de su expareja: “Tiene un debate moral”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T11:43:24.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/26/batalla-freire-salir-prision-dilema-expareja-debate-moral.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "247e3a663e80",
+   "t": "Del Toro forsikrer: Skadesproblemer er forbi",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T11:21:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/del-toro-forsikrer-skadesproblemer-er-forbi/11394696",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "ae012fa67ca6",
+   "t": "De Col de la Madone is geliefd bij de toppers",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T11:05:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/de-col-de-la-madone-is-geliefd-bij-de-toppers/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "99d3de262d3d",
+   "t": "Nys om stjernemøde: - De er næsten umulige at slå",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T10:53:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/nys-om-stjernemoede-de-er-naesten-umulige-at-slaa/11394655",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "9716786e0f00",
+   "t": "Alting eksploderede for Seixas under Touren",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T10:19:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/alting-eksploderede-for-seixas-under-touren/11394654",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "f5220273912e",
+   "t": "Van België tot El Salvador: in al deze landen wonnen Belgische en Nederlandse wielrenners dit seizoen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T10:00:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/van-belgie-tot-el-salvador-waar-wonnen-belgische-en-nederlandse-wielrenners-dit-seizoen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "9b4d30294634",
+   "t": "BALDINI E FRIZZO, LE STRADE SI DIVIDONO DOPO 12 ANNI: NEL 2027 SARANNO AVVERSARI",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:58:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798279165/ciclismo-team-continental-angelo-baldini-maurizio-frizzo-dilettantismo",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "bee908a81062",
+   "t": "UAE-hjælper ville aldrig være som Pogacar",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:58:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/uae-hjaelper-ville-aldrig-vaere-som-pogacar/11394648",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "0ccaed69a9d6",
+   "t": "Rijke eigenaren jagen de transfermarkt in het wielrennen aan",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:32:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/rijke-eigenaren-jagen-de-transfermarkt-in-het-wielrennen-aan/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "19b48424dfed",
+   "t": "Evenepoel tager særligt fravalg i jagten på succes",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:31:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/evenepoel-tager-saerligt-fravalg-i-jagten-paa-succes/11394643",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "4f93be7d964f",
+   "t": "Spin Cycle: It's the 2026 re-rewind part 2!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:25:00.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/spin-cycle-its-the-2026-re-rewind-part-2/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "258a2c00deae",
+   "t": "Plötzlich alles anders: Vom Strade-Sieg zur Schwangerschaft",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T09:00:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147585.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "cdcb6e145805",
+   "t": "'We zijn op het punt beland dat we de hele Alpe d'Huez in dranghekken moeten zetten'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T08:45:07.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/we-zijn-op-het-punt-beland-dat-we-de-hele-alpe-d-huez-in-dranghekken-moeten-zetten/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "5c695600ac6b",
+   "t": "YANIS BERTHOUD E LA CORSA PIU' DIFFICILE: «NON MI ARRENDERO', PROPRIO COME IN BICI»",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T08:00:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798220391/berthoud-incidente-riabilitazione-visma-lease-a-bike-storie-di-sport",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "f703206c78ea",
+   "t": "Die Radsport-News-Jahresrangliste der Frauen 2026",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T08:00:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147388.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "3c8f7110420a",
+   "t": "SD Worx-aanwinst Cédrine Kerbaol droomt van eindzege Tour de France Femmes: \"Toekomst zal uitwijzen of dat ooit lukt\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:55:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/sd-worx-aanwinst-cedrine-kerbaol-droomt-van-eindzege-tour-de-france-femmes-toekomst-zal-uitwijzen-of-dat-ooit-lukt/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "a735c8b3ca08",
+   "t": "Hoe een nederlaag de basis vormde voor de groene missie van Eric Vanderaerden",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:40:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/hoe-een-nederlaag-de-basis-vormde-voor-de-groene-missie-van-eric-vanderaerden/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "41cbcc7dbd50",
+   "t": "PEDALARE CON IL CUORE. UN DEFIBRILLATORE E 9.300 KM PEDALATI PER GLI ALTRI",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:30:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1797891120/gianluca-santacatterina-pedalare-con-il-cuore",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "e0ee9321507a",
+   "t": "RED BULL BORA, DRIZNERS ARRESTATO AD ANDORRA PER GUIDA IN STATO D'EBBREZZA. «HO COMMESSO UN ERRORE GRAVE»",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:20:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798220398/red-bull-bora-hansgrohe-jarrad-drizners-andorra-guida-in-stato-di-ebbrezza",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "dc6b8f4037db",
+   "t": "Kruijswijk heeft 'sneeuwmuur' allang een plek gegeven: 'Roze trui ligt tussen de rest'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:14:58.000Z",
+   "sources": [
+    {
+     "n": "NOS Wielrennen",
+     "u": "https://nos.nl/l/2645379",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "c5f492fe67ff",
+   "t": "L'ORA DEL PASTO. UNA STATUA PER CORRIERI, GREGARIO DI BARTALI E TIFOSO DI COPPI. GALLERY",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:10:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/26/1798230937/giovanni-corrieri-storia-ciclismo-gino-bartali-gregari-messina",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "d54a58e4d658",
+   "t": "Marianne Vos (39) denkt nog lang niet aan stoppen: “Het kriebelt wel weer”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:03:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/marianne-vos-39-denkt-nog-lang-niet-aan-stoppen-het-kriebelt-wel-weer/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "12c0dd9ac599",
+   "t": "Skjelmose blev gift på det helt rigtige tidspunkt, mener Kim A.",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T07:00:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/skjelmose-blev-gift-paa-det-helt-rigtige-tidspunkt-mener-kim-a./11391123",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "488824231d5a",
+   "t": "Flanders Classics-baas Tomas Van Den Spiegel doet opvallende wens bij Eli Iserbyt: “Ik mag dit niet zeggen, maar ik hoop dat Wout Mathieu nog één keer kan kloppen”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T06:07:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/veldrijden/flanders-classics-baas-tomas-van-den-spiegel-doet-opvallende-wens-bij-eli-iserbyt-ik-mag-dit-niet-zeggen-maar-ik-hoop-dat-wout-mathieu-nog-een-keer-kan-kloppen~a87e5b67/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "cb573cbfbcbb",
+   "t": "Van der Poel vs Van Aert, dos gigantes y una guerra sin final: así es su Navidad en el barro",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T05:59:41.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/26/der-poel-vs-aert-dos-gigantes-guerra-final-asi-navidad-barro.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "cf5d28c39da4",
+   "t": "Josemi Fernández y la paradoja de Caja Rural: “Nosotros casi no sabemos dónde vamos a estar en enero”",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-26T05:59:28.000Z",
+   "sources": [
+    {
+     "n": "Marca Ciclismo",
+     "u": "https://www.marca.com/ciclismo/2026/12/26/josemi-fernandez-paradoja-caja-rural-nosotros-sabemos-enero.html",
+     "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "2f86b3e4cf13",
+   "t": "Superprestige Heusden-Zolder : Wyseure creuse l’écart",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-25T23:11:49.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/courses/superprestige/superprestige-heusden-zolder-wyseure-creuse-lecart/",
+     "l": "fr"
+    }
+   ]
+  },
   {
    "id": "235f7c75d004",
    "t": "Transfer, Oberschenkelbruch, Ruhestandsgedanken und ein GT-Etappensieg",
@@ -11,6 +711,20 @@
     {
      "n": "Radsport-News",
      "u": "\n      http://www.radsport-news.com/sport/sportnews_147586.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "97b4769abed9",
+   "t": "Die Radsport-News-Jahresrangliste der Männer 2026",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-25T19:30:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147259.htm",
      "l": "de"
     }
    ]
@@ -1174,874 +1888,6 @@
      "n": "Marca Ciclismo",
      "u": "https://www.marca.com/ciclismo/vuelta-espana/2026/12/24/lavuelta-2027-sigue-encajando-puzzle.html",
      "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "6570baa48d79",
-   "t": "Wout van Aert is already thinking about his next act",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:32:16.000Z",
-   "sources": [
-    {
-     "n": "Canadian Cycling Magazine",
-     "u": "https://cyclingmagazine.ca/sections/news/wout-van-aert-is-already-thinking-about-his-next-act/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "3d9dfdd4907b",
-   "t": "El testigo clave contra Óscar Freire: \"La estaba estrangulando... Si coge un cuchillo nos mata a los dos\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:30:31.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/24/testigo-clave-oscar-freire-estrangulando-coge-cuchillo-mata-dos.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "287eb3951fe4",
-   "t": "Vom Rennsattel in den Hörsaal und ins Performance Center",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:23:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147352.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "99f529e0147b",
-   "t": "'On their 100% top level it's almost impossible to beat them' - Thibau Nys realistic ahead of Cyclo-cross World Cup battles against Mathieu van der Poel and Wout van Aert",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:20:09.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/on-their-100-percent-top-level-its-almost-impossible-to-beat-them-thibau-nys-realistic-ahead-of-cyclo-cross-world-cup-battles-against-mathieu-van-der-poel-and-wout-van-aert/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "c762ffb15ad2",
-   "t": "CROSS DELLA VIGILIA. MANTASIA E ZIPOLI FIRMANO LE VITTORIE TRA GLI JUNIORES",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:20:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798122120/ciclocross-juniores-sc-alfredo-binda-ktm-academy-le-marmotte-albiate",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "8c94044c7079",
-   "t": "“Mijn gedrag was onverantwoord en onaanvaardbaar”: ploegmaat van Remco Evenepoel biedt excuses aan voor rijden onder invloed",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:03:00.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/wielrennen/mijn-gedrag-was-onverantwoord-en-onaanvaardbaar-ploegmaat-van-remco-evenepoel-biedt-excuses-aan-voor-rijden-onder-invloed~ac4c6576/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "677ba7cffe4c",
-   "t": "Van Aert om fremtiden: - Der kommer et plot twist",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T14:00:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/incoming/van-aert-om-fremtiden-der-kommer-et-plot-twist/11393319",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "e920cdffd5e6",
-   "t": "DUMOULIN: «INVERTIRE LA DATA TRA AMSTEL E ROUBAIX? OPZIONE NON FATTIBILE»",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:56:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798121263/parigi-roubaix-2027--calendario-ciclistico-amstel-gold-race-elezioni-francesi",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "97b4769abed9",
-   "t": "Die Radsport-News-Jahresrangliste der Männer 2026",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:30:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147259.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "bd212eece472",
-   "t": "Red Bull-renner die dronken achter het stuur kroop, biedt zijn excuses aan",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:29:45.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/red-bull-renner-biedt-excuses-aan-na-arrestatie-wegens-rijden-onder-invloed/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "bc2b85aca1ba",
-   "t": "'I want to consolidate my position at the top of the sport' – Cameron Mason extends contract with 777tv",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:25:17.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-want-to-consolidate-my-position-at-the-top-of-the-sport-cameron-mason-extends-contract-with-777tv/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "d40d8f87fad3",
-   "t": "CROSS VIGILIA. DAGNONI, BUGNO, SCIREA, ALLOCCHIO, MAGRINI E TANTI ALTRI NEL RICORDO DI GIOVANNI BARTESAGHI.",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:16:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798118324/ciclismo-cross-ciclocross-albiate-giovanni-bartesaghi",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "5a5c64ce7dbb",
-   "t": "Waarom UAE-talent António Morgado belofte nog niet inlost: \"Ik heb soms zulke goeie benen, maar ik kan er niks mee doen\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:01:47.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/waarom-uae-talent-antonio-morgado-belofte-nog-niet-inlost-ik-heb-soms-zulke-goeie-benen-maar-ik-kan-er-niks-mee-doen/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "1662a3a134d8",
-   "t": "The 5 Cycling Innovations That Defined 2026: Velo Awards Nominees",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:00:47.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/road/road-gear/velo-innovation-of-the-year-2026-nominees/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "dbf589303a1e",
-   "t": "Highlights of 2026 – Part V",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:00:21.000Z",
-   "sources": [
-    {
-     "n": "The Inner Ring (inrng.com)",
-     "u": "https://inrng.com/2026/12/highlights-of-2026-part-v/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "d7b62ae8e04f",
-   "t": "Svarre har fået blod på tanden efter gennembrud",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T13:00:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/svarre-har-faaet-blod-paa-tanden-efter-gennembrud/11392211",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "ea6ea3a98f01",
-   "t": "CROSS VIGILIA. BONI (GRUPPO NULLI) E BRANCHINI (HARD ROCK) PRIMEGGIANO TRA GLI ALLIEVI",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:35:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798116477/ciclismo-cross-allievi-stefano-boni-giovanni-bartesaghi",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "a14368cc0e8e",
-   "t": "JOIN lanceert virtueel trainingsplatform met beklimmingen als de Cauberg en Col d'Èze",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:32:24.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/join-lanceert-virtueel-trainingsplatform-met-beklimmingen-als-de-cauberg-en-col-d-eze/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "d4bc089a1f8e",
-   "t": "Detenido un ciclista del Red Bull-Bora en Andorra tras dar 2,80 g/l de alcohol al volante",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:27:17.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/24/detenido-ciclista-red-bull-bora-andorra-dar-2-80-g-l-alcohol-volante.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "3fcc163ff1ae",
-   "t": "Wielrennen op televisie: test jouw kennis met deze wielerpuzzel!",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:05:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/wielrennen-op-televisie-test-jouw-kennis-met-deze-wielerpuzzel/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "0ebd8c8f069d",
-   "t": "Segovia lista para albergar la 91 edición de la Carrera del Pavo",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:00:32.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/24/segovia-lista-albergar-91-edicion-carrera-pavo.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "eb53d977ff2d",
-   "t": "Lucinda Brand’s winning streak is going to a good cause",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:00:19.000Z",
-   "sources": [
-    {
-     "n": "Canadian Cycling Magazine",
-     "u": "https://cyclingmagazine.ca/sections/news/lucinda-brands-winning-streak-is-going-to-a-good-cause/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "4b06ea07f0ac",
-   "t": "Can you name every Grand Tour stage winner from 2026?",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T12:00:00.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/cycling-culture/can-you-name-every-grand-tour-stage-winner-from-2026/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "4c911dc008d2",
-   "t": "Kuss om fremtiden: Andre hold har vist interesse",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T11:30:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/kuss-om-fremtiden-andre-hold-har-vist-interesse/11392242",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "c02f301a52f9",
-   "t": "20-Gram DQs, 3 Millimeters, and Bike Throws: The 6 Wildest Sprints of 2026",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T11:25:29.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/road/road-racing/best-cycling-sprints-2026/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "7a9f2a2f4d93",
-   "t": "Josu Larrazabal: \"Juan Ayuso demostró una madurez enorme en el Tour\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T10:28:04.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/24/josu-larrazabal-juan-ayuso-demostro-madurez-enorme-tour.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "5d92edfe7469",
-   "t": "Cameron Mason viert kerst met contractverlenging bij 777tv",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T10:28:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/cameron-mason-viert-kerst-met-contractverlenging-bij-777tv/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "61d05573b123",
-   "t": "Vingegaard slår fast: - Det er ret gammeldags at sige",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T10:00:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/vingegaard-slaar-fast-det-er-ret-gammeldags-at-sige/11391242",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "cca8e3975065",
-   "t": "Competition: Win an Abus AirBreaker helmet and Bordo lock worth £340",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T09:58:43.000Z",
-   "sources": [
-    {
-     "n": "Cyclist (cyclist.co.uk)",
-     "u": "https://www.cyclist.co.uk/news/competition-win-abus-airbreaker-helmet-bordo-lock",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "625519fbfb40",
-   "t": "CROSS VIGILIA. CESARINI (GUBBIO) E MANCO (AGRATESE) FESTEGGIANO TRA GLI ESORDIENTI",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T09:55:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798106205/cross-vigilia-2026-esordienti-cesarini",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "74069ab12c3c",
-   "t": "Tom Dumoulin wil met Amstel Gold Race niet week opschuiven voor Parijs-Roubaix: \"Kan helemaal niet\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T09:26:04.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/tom-dumoulin-wil-met-amstel-gold-race-niet-week-opschuiven-voor-parijs-roubaix-kan-helemaal-niet/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "daa451bef452",
-   "t": "Rick Pluimers ziet ook kansen door komst Arnaud De Lie: “Dan kan ik all-in gaan”",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T09:00:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/rick-pluimers-ziet-ook-kansen-door-komst-arnaud-de-lie-dan-kan-ik-all-in-gaan/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "b7098fc554d9",
-   "t": "How on earth does anyone complete the Rapha Festive 500? Here’s why we aren’t even trying",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T09:00:00.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/cycling-culture/how-on-earth-does-anyone-complete-the-rapha-festive-500-heres-why-we-arent-even-trying/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "b8a258be8d73",
-   "t": "Christoph Roodhooft begrijpt keuze Mathieu van der Poel: \"Misschien vinden we volgend jaar weer reden om te crossen\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:50:11.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/christoph-roodhooft-kadert-late-crossplannen-mathieu-van-der-poel-misschien-vinden-we-volgend-jaar-wel-weer-een-reden/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "9cea446c41c0",
-   "t": "Renner Red Bull-BORA-hansgrohe dronken achter het stuur: arrestatie met 2,8 promille",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:33:30.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/renner-red-bull-bora-hansgrohe-dronken-achter-het-stuur-arrestatie-met-2-8-promille/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "a0dde3c409fa",
-   "t": "Peter Winnen stierf duizend doden voor het wit: \"Ik heb die witte trui altijd als een grote prijs gezien\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:24:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/peter-winnen-stierf-duizend-doden-voor-het-wit-ik-heb-die-witte-trui-altijd-als-een-grote-prijs-gezien/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "1fbb8c8b8a71",
-   "t": "Schrempf: Am Frühstückstisch neben und im Sprintzug vor Wiebes",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:22:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147526.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "61cfb7fc2ae8",
-   "t": "Jeroen Vanbelleghem en Karsten Kroon vallen op als commentaarduo: \"Onze karakters verschillen en toch komen we goed overeen\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:03:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/jeroen-vanbelleghem-en-karsten-kroon-vallen-op-als-commentaarduo-onze-karakters-verschillen-en-toch-komen-we-goed-overeen/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "52d8a24b4a32",
-   "t": "AAA CERCASI DALLA COREA PARTECIPANTE DELLA MARATONA DELLE DOLOMITI 2023",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:00:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1797971922/ciclista-amatore-corea-maratona-dles-dolomites",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "f703206c78ea",
-   "t": "Die Radsport-News-Jahresrangliste der Frauen 2026",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:00:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147388.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "61f52f4b086b",
-   "t": "Van Aert retter kritik: - Det er bare farligt derude",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T08:00:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/van-aert-retter-kritik-det-er-bare-farligt-derude/11391206",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "70731128bbaf",
-   "t": "Nach verpasster Tour im Meistertrikot zu neuem Team",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:48:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147561.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "8c5b5e660a1f",
-   "t": "DMT. IAAN GRAVEL: DIMPLE TECH E CHIUSURA BOA LI2 PER UNA SCARPA LEGGERA E PERFORMANTE",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:44:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798103329/ciclismo-gravel-scarpe-da-ciclismo-dmt-tecnologia-dimple-tech",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "90ae781b7fb2",
-   "t": "LA SCELTA DI CONTI. «CHIUDO LA CARRIERA, MI DEDICHERO' AI GIOVANI DEL TEAM CORATTI»",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:32:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798056594/valerio-conti-ritiro-giro-italia-fine-carriera",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "098fb52732e7",
-   "t": "Mostoja Rockets verliest 4,5 miljoen euro aan ploegwaarde, nieuwe leider in Wielerflits Fantasy Game",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:30:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/mostoja-rockets-verliest-4-5-miljoen-euro-aan-ploegwaarde-nieuwe-leider-in-wielerflits-fantasy-game/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "218e7f60b7d0",
-   "t": "THE BEST OF CYCLING 2026, LA FOTO PIU' BELLA E' DI ETIENNE GARNIER. GALLERY",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:25:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798039674/ciclismo-fotografia-concorso-internazionale-the-best-of-cycling-brandon-mc-nulty",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "8d992f14b459",
-   "t": "MARTINELLI RIPARTE DALLO SWATT CLUB E PUNTA AL TRIATHLON",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:20:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798065373/mercato-ciclismo-swatt-club-bardiani-triathlon",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "560bfe55f3c3",
-   "t": "SELLE SMP E FAS AIRPORT SERVICES GUERCIOTTI PREMAC: UNA PARTNERSHIP VINCENTE CHE CONTINUA",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:10:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798038081/ciclismo-ciclocross-selle-smp-guerciotti-partnership-tecnica",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "14643bc5e84b",
-   "t": "Weinig appetijt om te crossen op kerst, maar dat heeft niet veel met 25 december te maken: “Kerstmis? Wat is dat? Wij kennen dat niet”",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:08:58.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/veldrijden/weinig-appetijt-om-te-crossen-op-kerst-maar-dat-heeft-niet-veel-met-25-december-te-maken-kerstmis-wat-is-dat-wij-kennen-dat-niet~a64f6450/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "cea24ac3b969",
-   "t": "SELLE SMP MASTER CROSS, DOMENICA 27 APPUNTAMENTO A CASTELLO ROGANZUOLO",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:05:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798056828/ciclocross-selle-smp-master-cross-categorie-giovanili-treviso",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "3e23df3b20d7",
-   "t": "ALE CX TEAM. NATALE IN SELLA PER SCALORBI, MAIFRE' AZZURRA IN FRANCIA",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:01:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798108483/ciclocross-ale-cx-team-uci-coppa-del-mondo-belgio-ciclismo-giovanile",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "0f40e54cf368",
-   "t": "NATALE AL VEJ, SUCCESSO OLTRE OGNI PREVISIONE: 250 CICLISTI IN FESTA SULLE ALTURE DI PIASCO",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:01:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798116240/ciclismo-natale-al-vej-cicloturismo-piasco-comunita-ciclistica",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "21e4b85eac03",
-   "t": "Wat weet jij nog van San Remo, Vlaanderen en Roubaix? Speel nu de Monumenten Quiz!",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:00:14.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/wat-weet-jij-nog-van-san-remo-vlaanderen-en-roubaix-speel-nu-de-monumenten-quiz/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "ec8f17284446",
-   "t": "LA CENA DEI GIUDICI DI GARA TOSCANI PER GLI AUGURI DI NATALE",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T07:00:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/24/1798056943/federazione-ciclistica-italiana-giudici-di-gara-toscana-commissari-nazionali",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "42ba193818fd",
-   "t": "Matt MacDuff ends seven year run with Norco",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T06:55:22.000Z",
-   "sources": [
-    {
-     "n": "Canadian Cycling Magazine",
-     "u": "https://cyclingmagazine.ca/mtb/matt-macduff-ends-seven-year-run-with-norco/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "eee5b5a2e319",
-   "t": "El caso Óscar Freire se complica: una presunta amenaza de muerte, 64 puntos y grapas y un recurso para salir de prisión",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T06:07:51.000Z",
-   "sources": [
-    {
-     "n": "Marca Ciclismo",
-     "u": "https://www.marca.com/ciclismo/2026/12/24/caso-oscar-freire-complica-presunta-amenaza-muerte-64-puntos-grapas-recurso-salir-prision.html",
-     "l": "es"
-    }
-   ]
-  },
-  {
-   "id": "03b68bae3309",
-   "t": "Voorbeschouwing: Wereldbeker Gavere 2026 - Van der Poel en Van Aert kleuren beste deelnemersveld van de winter",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T06:00:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/voorbeschouwing-wereldbeker-gavere-2026-van-der-poel-en-van-aert-kleuren-beste-deelnemersveld-van-de-winter/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "54d49af5db49",
-   "t": "Jip van den Bos zie en hoor je steeds vaker bij Eurosport: \"Dat tactische spelletje uitleggen aan de kijker is heel leuk\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T05:30:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/jip-van-den-bos-zie-en-hoor-je-steeds-vaker-bij-eurosport-dat-tactische-spelletje-uitleggen-aan-de-kijker-is-heel-leuk/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "b2519ed6091f",
-   "t": "Giro, Tour, or Vuelta? Confirmed 2027 Schedules for Cycling’s Top Riders",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T05:13:04.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/road/road-racing/tour-giro-or-vuelta-confirmed-2027-start-lists/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "003ad0ba2f72",
-   "t": "Nog meer kopzorgen voor organisator Parijs-Roubaix na overlap met Franse presidentsverkiezingen: Amstel Gold Race niet happig om te ruilen",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T05:06:00.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/wielrennen/nog-meer-kopzorgen-voor-organisator-parijs-roubaix-na-overlap-met-franse-presidentsverkiezingen-amstel-gold-race-niet-happig-om-te-ruilen~a98ef736/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "f84de1b10a25",
-   "t": "Anna van der Breggen ontdekt in tweede carrière wat haar écht gelukkig maakt als wielrenster",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T04:00:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/anna-van-der-breggen-ontdekt-in-tweede-carriere-wat-haar-echt-gelukkig-maakt-als-wielrenster/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "b2244672209e",
-   "t": "Out of office: Happy holidays from Escape",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-24T00:15:05.000Z",
-   "sources": [
-    {
-     "n": "Escape Collective",
-     "u": "https://escapecollective.com/out-of-office-happy-holidays-from-escape/",
-     "l": "en"
     }
    ]
   }
