@@ -1,6 +1,538 @@
 {
- "updated": "2026-12-29T16:07:03.175Z",
+ "updated": "2026-12-29T22:32:31.858Z",
  "groups": [
+  {
+   "id": "2eaa7e3bc5d6",
+   "t": "Threaded: A quick way to remove rust from screw heads",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T21:33:00.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/threaded-66-a-quick-way-to-remove-rust-from-screw-heads/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "30a4481a67b1",
+   "t": "Four tech trends we actually want to see in 2027",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T21:17:18.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/four-tech-trends-we-actually-want-to-see-in-2027/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "f175c7d826ed",
+   "t": "Gordon Ramsay (Yes, That Gordon) May Have Leaked New Zwift Ride Screen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T20:00:14.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/gordon-ramsay-yes-that-gordon-may-have-leaked-new-zwift-ride-screen/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "c60c5b0e2ce0",
+   "t": "Trotz bitterem Tour-Aus eine Klassesaison - und nun Giro-Magnet",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T20:00:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147608.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "441db4990b50",
+   "t": "The Kerstperiode continues with a night of racing in Diegem",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T19:47:19.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/the-kerstperiode-continues-with-a-night-of-racing-in-diegem/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "a82ef956a60a",
+   "t": "Ezra Caudell extends with Modern Adventure Factor Racing through 2029 as he focuses on healing process 'to regain the use of his body, limbs and brain'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T19:04:16.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/ezra-caudell-extends-with-modern-adventure-factor-racing-through-2029-as-he-focuses-on-healing-process-to-regain-the-use-of-his-body-limbs-and-brain/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "81189550dc57",
+   "t": "Jonas Vingegaard: \"Geloof nog altijd dat ik de Tour de France kan winnen\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T19:00:18.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/jonas-vingegaard-geloof-nog-altijd-dat-ik-komende-zomer-de-tour-de-france-kan-winnen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "e94e4b2b9b05",
+   "t": "Visma | Lease a Bike-talent Viktória Chladoňová ontbolstert onder vleugels van Wout van Aert",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T18:38:04.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/visma-lease-a-bike-talent-viktoria-chladonova-ontbolstert-onder-vleugels-van-wout-van-aert/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "f35ffbab2254",
+   "t": "Hoe Thibau Nys nergens naartoe reed in Besançon en België met een renner minder naar het WK dreigt te moeten gaan",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T18:24:25.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/veldrijden/hoe-thibau-nys-nergens-naartoe-reed-in-besancon-en-belgie-met-een-renner-minder-naar-het-wk-dreigt-te-moeten-gaan~a65f8a0f/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "5758eb13785f",
+   "t": "De wielershirts van 2027: in deze kleuren rijden Remco Evenepoel, Wout van Aert en Tadej Pogacar straks rond",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T18:19:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/wielrennen/de-wielershirts-van-2027-in-deze-kleuren-rijden-remco-evenepoel-wout-van-aert-en-tadej-pogacar-straks-rond~a70eaeae/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "8dcb7c006d21",
+   "t": "Davide Piganzoli wil in schaduw van Jonas Vingegaard blijven groeien: \"Ik kan het soms zelf amper geloven\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T18:00:23.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/davide-piganzoli-wil-in-schaduw-van-vingegaard-blijven-groeien-ik-kan-het-soms-zelf-amper-geloven/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "46389d14e477",
+   "t": "Superprestige Diegem 2026: Programma, deelnemers, tv-gids en uitslagen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T18:00:23.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/superprestige-diegem-2026-programma-deelnemers-tv-gids-en-uitslagen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "b6cd02942d22",
+   "t": "Vingegaard afslører nyt kneb i jagten på Pogacar",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:57:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/vingegaard-afsloerer-nyt-kneb-i-jagten-paa-pogacar/11397399",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "4213db59fac4",
+   "t": "Lidl-Trek-rensters Blanka Vas en Fleur Moors passen voor WK veldrijden in Oostende",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:27:15.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/lidl-trek-rensters-blanka-vas-en-fleur-moors-passen-voor-wk-veldrijden-in-oostende/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "16ec60743086",
+   "t": "Thibau Nys ends day early at World Cup Besançon with nagging back issues and lack of traction in mud 'never experienced before'",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:25:49.000Z",
+   "sources": [
+    {
+     "n": "Cyclingnews",
+     "u": "https://www.cyclingnews.com/pro-cycling/racing/thibau-nys-ends-day-early-at-world-cup-besancon-with-nagging-back-issues-and-lack-of-traction-in-mud-never-experienced-before/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "65849c6e61aa",
+   "t": "Talent endt i kørestol: - Hvorfor mig?",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:25:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/talent-endt-i-koerestol-hvorfor-mig/11397412",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "d90cc05e8d22",
+   "t": "Van Empel details major health issues that led her to step away from racing",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:15:36.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/van-empel-details-major-health-issues-that-led-her-to-step-away-from-racing/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "163cf2958958",
+   "t": "Waar Remco Evenepoel de hegemonie van Tadej Pogačar en Mathieu van der Poel kan doorbreken",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:14:00.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/waar-remco-evenepoel-de-hegemonie-van-tadej-pogacar-en-mathieu-van-der-poel-kan-doorbreken/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "0477998d6ca7",
+   "t": "‘That’s pretty special’: Tibor Del Grosso on World Cup lead with Besançon win",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:11:33.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/thats-pretty-special-tibor-del-grosso-on-world-cup-lead-with-besancon-win/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "ab4923e4601b",
+   "t": "Lavreysen en Wiebes snellen naar nieuwe Nederlandse titels op NK baanwielrennen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:09:46.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/lavreysen-en-wiebes-snellen-naar-nieuwe-nederlandse-titels-op-nk-baanwielrennen/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "ec334a6038c4",
+   "t": "Island Cup announces 2027 cross country and enduro calendars",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:06:55.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/island-cup-announces-2027-cross-country-and-enduro-calendars/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "60f3fc34015e",
+   "t": "Bäckstedt and Del Grosso break through with first World Cup wins",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:02:32.000Z",
+   "sources": [
+    {
+     "n": "Escape Collective",
+     "u": "https://escapecollective.com/backstedt-and-del-grosso-break-through-with-first-world-cup-wins/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "c35b3135da0e",
+   "t": "Test je kennis met de Remco Evenepoel Quiz!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T17:00:26.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/test-je-kennis-met-de-remco-evenepoel-quiz/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "9436f46624d7",
+   "t": "The Top 20 Bicycle Stories of 2026 on BikeRumor!",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:58:02.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/the-top-20-bicycle-stories-of-2026-on-bikerumor/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "b93833c803ab",
+   "t": "Karrierens store milepæl: - Noget helt særligt",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:56:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/karrierens-store-milepael-noget-helt-saerligt/11397323",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "6bfccaafa13d",
+   "t": "Olympia On the Road Again w/ Fully Modern Galattica",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:50:00.000Z",
+   "sources": [
+    {
+     "n": "Bikerumor",
+     "u": "https://bikerumor.com/olympia-galattica-road-bike/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "3ec211923518",
+   "t": "Cyclo-cross : Tibor Del Grosso vainqueur et leader à Besançon",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:43:44.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/courses/coupe-du-monde-de-cyclocross/cyclo-cross-tibor-del-grosso-vainqueur-et-leader-a-besancon/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
+   "id": "178951de073c",
+   "t": "Velo 2026 Gravel Bike of the Year Winner: The Giant Revolt Advanced SL",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:42:51.000Z",
+   "sources": [
+    {
+     "n": "Velo",
+     "u": "https://velo.outsideonline.com/gravel/gravel-gear/2026-velo-gravel-bike-winner-giant-revolt-advanced-sl/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "445ce4ac2eec",
+   "t": "ADDIO A GIANFRANCO FANTON, STORICO PATRON DEL CICLISMO AMATORIALE BERGAMASCO",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:41:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/29/1798562763/ciclismo-amatoriale-acsi-bergamo-organizzazione-ciclistiche",
+     "l": "it"
+    }
+   ]
+  },
+  {
+   "id": "133854365eef",
+   "t": "Del Grosso en Vanthourenhout kunnen zich opmaken voor spannende tweestrijd om Wereldbeker",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:33:26.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/del-grosso-en-vanthourenhout-kunnen-zich-opmaken-voor-spannende-tweestrijd-om-wereldbeker/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "6e68982ddaf5",
+   "t": "Hij krijgt er geen genoeg van: Remco Evenepoel verkent na kasseien van Parijs-Roubaix nu ook hellingen van Ronde van Vlaanderen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:28:00.000Z",
+   "sources": [
+    {
+     "n": "HLN Wielrennen",
+     "u": "https://www.hln.be/wielrennen/hij-krijgt-er-geen-genoeg-van-remco-evenepoel-verkent-na-kasseien-van-parijs-roubaix-nu-ook-hellingen-van-ronde-van-vlaanderen~a98ef736/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "bafe1e2541dd",
+   "t": "Michael Vanthourenhout ziet nadeel in strijd met Del Grosso om wereldbekerklassement",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:24:16.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/michael-vanthourenhout-ziet-nadeel-in-strijd-met-del-grosso-om-wereldbekerklassement/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "22517e368f76",
+   "t": "Frygter tendens: Cykling bliver som Formel 1",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:21:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/frygter-tendens-cykling-bliver-som-formel-1/11397361",
+     "l": "da"
+    }
+   ]
+  },
+  {
+   "id": "25bf368c04b9",
+   "t": "Cyclo-cross : Lison Desprez s’offre son premier podium à domicile",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:17:27.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/courses/coupe-du-monde-de-cyclocross/cyclo-cross-lison-desprez-soffre-son-premier-podium-a-domicile/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
+   "id": "93470b1da7fc",
+   "t": "Ayato Kimura revives urban freeride at full throttle",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:08:03.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/ayato-kimura-revives-urban-freeride-at-full-throttle/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "dab5065353b7",
+   "t": "Crossdag van Thibau Nys eindigt in mineur: \"Herstel zal nodig zijn\"",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:06:51.000Z",
+   "sources": [
+    {
+     "n": "Wielerflits",
+     "u": "https://www.wielerflits.nl/nieuws/crossdag-van-thibau-nys-eindigt-in-mineur-herstel-zal-nodig-zijn/",
+     "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "86414a5bf6de",
+   "t": "South Korea cracks down on brakeless fixies",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:04:14.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/south-korea-cracks-down-on-brakeless-fixies/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "d56e6ccf71d8",
+   "t": "Freires familie bryder tavsheden i voldssag",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T16:00:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/freires-familie-bryder-tavsheden-i-voldssag/11397370",
+     "l": "da"
+    }
+   ]
+  },
   {
    "id": "4cfdffce52fb",
    "t": "World Cup Besançon: Tibor Del Grosso pushes away from series leader Michael Vanthourenhout for first series victory and overall lead",
@@ -12,6 +544,20 @@
      "n": "Cyclingnews",
      "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-men/results/",
      "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "1d4734f4eaf8",
+   "t": "Uheldig sprinter vil gøre som Mads P.",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T15:49:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/uheldig-sprinter-vil-goere-som-mads-p./11397326",
+     "l": "da"
     }
    ]
   },
@@ -72,6 +618,20 @@
    ]
   },
   {
+   "id": "49659bae4483",
+   "t": "Tibor Del Grosso’s first elite World Cup victory gives him series lead",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T15:21:05.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/cyclocross/tibor-del-grossos-first-elite-world-cup-victory-gives-him-series-lead/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "0d0c0fb98e39",
    "t": "Tibor Del Grosso slaat toe in modderige Wereldbeker Besançon, vroege aftocht Nys",
    "s": "",
@@ -82,6 +642,20 @@
      "n": "Wielerflits",
      "u": "https://www.wielerflits.nl/nieuws/tibor-del-grosso-slaat-toe-in-modderige-wereldbeker-besancon-vroege-aftocht-nys/",
      "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "f4a002958117",
+   "t": "Del Grosso tager sæsonens første sejr i stor Nys-nedtur",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T15:11:09.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/cross/del-grosso-tager-saesonens-foerste-sejr-i-stor-nys-nedtur/11397299",
+     "l": "da"
     }
    ]
   },
@@ -138,6 +712,34 @@
      "n": "Bikerumor",
      "u": "https://bikerumor.com/storck-aerfast5-pro-sketch-artist-bike/",
      "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "c3e6b0c5ce15",
+   "t": "Remco-Roubaix? Is Evenepoel doing it or what?",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T14:49:05.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/sections/news/remco-roubaix-is-evenepoel-doing-it-or-what/",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "8642c0431ec3",
+   "t": "L'EQUIPE. POGACAR E VOLLERING, CAMPIONI DEI CAMPIONI",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T14:35:00.000Z",
+   "sources": [
+    {
+     "n": "TuttoBiciWeb",
+     "u": "https://www.tuttobiciweb.it/article/2026/12/29/1798562427/tadej-pogacar-demi-vollering-campioni-dei-campioni-l-equipe",
+     "l": "it"
     }
    ]
   },
@@ -212,6 +814,20 @@
    ]
   },
   {
+   "id": "b08110ae39d8",
+   "t": "World Cup-mudderfest: Stjerner styrtede og kom i problemer",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T14:08:13.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/cross/world-cup-mudderfest-stjerner-styrtede-og-kom-i-problemer/11397216",
+     "l": "da"
+    }
+   ]
+  },
+  {
    "id": "e7d367b206a3",
    "t": "Lucinda Brand (2e) na 'zware bevalling' in Besançon: \"Ik wilde mezelf niet gek laten maken\"",
    "s": "",
@@ -268,6 +884,34 @@
    ]
   },
   {
+   "id": "97b4769abed9",
+   "t": "Die Radsport-News-Jahresrangliste der Männer 2026",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T13:45:00.000Z",
+   "sources": [
+    {
+     "n": "Radsport-News",
+     "u": "\n      http://www.radsport-news.com/sport/sportnews_147259.htm",
+     "l": "de"
+    }
+   ]
+  },
+  {
+   "id": "5f24c65199fd",
+   "t": "Canada’s Rafaelle Carrier earns second World Cup top-10 in three days",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T13:39:29.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/cyclocross/canadas-rafaelle-carrier-earns-second-world-cup-top-10-in-three-days/",
+     "l": "en"
+    }
+   ]
+  },
+  {
    "id": "d81637bba487",
    "t": "World Cup Besançon: Zoe Bäckstedt sweeps to first-ever series victory with dominant solo ride",
    "s": "",
@@ -320,6 +964,20 @@
      "n": "Marca Ciclismo",
      "u": "https://www.marca.com/ciclismo/2026/12/29/familia-oscar-freire-rompe-silencio-repetir-acusacion-muchas-veces-convierte-verdad.html",
      "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "d3c3e3c8c150",
+   "t": "Tidligere l'Avenir-vinder stopper karrieren",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T13:15:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/tidligere-lavenir-vinder-stopper-karrieren/11397059",
+     "l": "da"
     }
    ]
   },
@@ -506,6 +1164,20 @@
    ]
   },
   {
+   "id": "a48ae6b3a345",
+   "t": "Visma-juvel: - Vingegaard kan stadig vinde Touren",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T11:45:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/visma-juvel-vingegaard-kan-stadig-vinde-touren/11397005",
+     "l": "da"
+    }
+   ]
+  },
+  {
    "id": "8e39c0c41a62",
    "t": "RED-S-Syndrom: Van Empel litt jahrelang an Energiedefizit",
    "s": "",
@@ -576,6 +1248,34 @@
    ]
   },
   {
+   "id": "3f6c6e9c2d84",
+   "t": "Meet the maker: Julius Maise of Fendersnob",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T11:00:00.000Z",
+   "sources": [
+    {
+     "n": "Cyclist (cyclist.co.uk)",
+     "u": "https://www.cyclist.co.uk/in-depth/julius-maise-fendersnob",
+     "l": "en"
+    }
+   ]
+  },
+  {
+   "id": "f63738135dfa",
+   "t": "Komet åbner op om nedtur: Ramt af mystisk sygdom",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T10:46:03.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/incoming/komet-aabner-op-om-nedtur-ramt-af-mystisk-sygdom/11396985",
+     "l": "da"
+    }
+   ]
+  },
+  {
    "id": "b7a8472eada7",
    "t": "Demi Vollering en Tadej Pogačar door L’Équipe verkozen tot beste sporters ter wereld in 2026",
    "s": "",
@@ -628,6 +1328,20 @@
      "n": "Wielerflits",
      "u": "https://www.wielerflits.nl/nieuws/beide-leiders-lopen-uit-dit-is-de-stand-van-zaken-in-de-wielerflits-fantasy-game-veldrijden/",
      "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "fbd7b4a6ee21",
+   "t": "Tidligere stortalent opgiver: Uheld ødelagde karrieren",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T09:35:29.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/tidligere-stortalent-opgiver-uheld-oedelagde-karrieren/11396892",
+     "l": "da"
     }
    ]
   },
@@ -702,6 +1416,20 @@
    ]
   },
   {
+   "id": "02412658a92b",
+   "t": "Danske stjerner missede podiet i Ballerup",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T08:55:47.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/bane/danske-stjerner-missede-podiet-i-ballerup/11396843",
+     "l": "da"
+    }
+   ]
+  },
+  {
    "id": "29503106f915",
    "t": "EVENEPOEL ASSAGGIA IL PAVÉ DELLA ROUBAIX, MA PER IL DEBUTTO BISOGNERÀ ASPETTARE",
    "s": "",
@@ -754,6 +1482,20 @@
      "n": "NOS Wielrennen",
      "u": "https://nos.nl/l/2645706",
      "l": "nl"
+    }
+   ]
+  },
+  {
+   "id": "216956ea652c",
+   "t": "Sådan overtog Del Grosso World Cup-førertrøjen",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T08:15:00.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/live/saadan-overtog-del-grosso-world-cup-foerertroejen/11383248",
+     "l": "da"
     }
    ]
   },
@@ -880,6 +1622,20 @@
      "n": "Marca Ciclismo",
      "u": "https://www.marca.com/ciclismo/2026/12/29/2026-renacer-ciclismo-espanol-repaso-ano-devolvio-ilusion-peloton-patrio.html",
      "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "c2ec50d39a4f",
+   "t": "Did Sam Hill just join this Canadian brand?",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-29T04:53:06.000Z",
+   "sources": [
+    {
+     "n": "Canadian Cycling Magazine",
+     "u": "https://cyclingmagazine.ca/mtb/did-sam-hill-just-join-this-canadian-brand/",
+     "l": "en"
     }
    ]
   },
@@ -1836,6 +2592,20 @@
    ]
   },
   {
+   "id": "3021079304dd",
+   "t": "Présentation de l’équipe Bahrain Victorious 2027",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-28T10:18:41.000Z",
+   "sources": [
+    {
+     "n": "Vélo 101",
+     "u": "https://www.velo101.com/actualite/cyclisme/presentation-de-lequipe-bahrain-victorious-2027/",
+     "l": "fr"
+    }
+   ]
+  },
+  {
    "id": "220c6f90178d",
    "t": "EKOI. PERF CORE CARBON LACE: AERODINAMICHE, LEGGERE E CON I LACCI",
    "s": "",
@@ -1972,6 +2742,20 @@
      "n": "Marca Ciclismo",
      "u": "https://www.marca.com/ciclismo/2026/12/28/secretos-peloton-television-abre-entranas-ciclismo.html",
      "l": "es"
+    }
+   ]
+  },
+  {
+   "id": "7599da0c88c2",
+   "t": "Medie: Decathlon henter Seixas-erstatning",
+   "s": "",
+   "c": "other",
+   "date": "2026-12-28T08:23:18.000Z",
+   "sources": [
+    {
+     "n": "Feltet.dk",
+     "u": "https://feltet.dk/landevej/medie-decathlon-henter-seixas-erstatning/11395932",
+     "l": "da"
     }
    ]
   },
@@ -2209,300 +2993,6 @@
     {
      "n": "NOS Wielrennen",
      "u": "https://nos.nl/l/2645566",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "f05a9a817432",
-   "t": "Colnago (94), grondlegger van de fiets van Merckx en Pogacar, overleden",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T21:31:11.000Z",
-   "sources": [
-    {
-     "n": "NOS Wielrennen",
-     "u": "https://nos.nl/l/2645561",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "88d569fa9cc2",
-   "t": "Disaster Almost Strikes for Wout Van Aert",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T19:30:55.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/disaster-almost-strikes-for-wout-van-aert/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "af8f4889ca47",
-   "t": "ADDIO COLNAGO, IL COMMOVENTE SALUTO DI LARA COMI",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T19:17:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/27/1798399161/ernesto-colnago-ciclismo-lara-comi-storia-del-ciclismo-leggende-del-ciclismo",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "c64b58c5ac97",
-   "t": "Ervaring en verstand van ‘chouchou’ Wout van Aert bleken maatje groter dan durf en techniek: “Het deed letterlijk pijn aan mijn oren”",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T18:41:00.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/veldrijden/ervaring-en-verstand-van-chouchou-wout-van-aert-bleken-maatje-groter-dan-durf-en-techniek-het-deed-letterlijk-pijn-aan-mijn-oren~acda0cec/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "bd990dc2cbf8",
-   "t": "Geniets blutig nach Konfrontation mit Autofahrer",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T18:41:00.000Z",
-   "sources": [
-    {
-     "n": "Radsport-News",
-     "u": "\n      http://www.radsport-news.com/sport/sportnews_147599.htm",
-     "l": "de"
-    }
-   ]
-  },
-  {
-   "id": "472ca9a15362",
-   "t": "Touren ændrede alt for Seixas",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T18:30:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/touren-aendrede-alt-for-seixas/11395455",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "61aa4aea476d",
-   "t": "‘I still have a little work to do’ - Aubin Sparfel makes his mark with career-best fourth at Namur World Cup",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T18:02:46.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "97f39ee4a4ec",
-   "t": "Het nieuwe leven van Robert Gesink op en naast de fiets: “Er komt vast iets waar ik aan vast blijf plakken”",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T17:40:00.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/het-nieuwe-leven-van-robert-gesink-op-en-naast-de-fiets-er-komt-vast-iets-waar-ik-aan-vast-blijf-plakken/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "54e54c22d0b4",
-   "t": "Fra handicaphjælper til WorldTouren: - Det er gået sindssygt hurtigt",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T17:30:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/landevej/fra-handicaphjaelper-til-worldtouren-det-er-gaaet-sindssygt-hurtigt/11395396",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "0dc5c42428e0",
-   "t": "Geen Namen, wel stevige trainingsrit voor Van der Poel: \"Lieve lach naar de trainer volstond niet\"",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T17:23:27.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/geen-namen-wel-stevige-trainingsrit-voor-van-der-poel-lieve-lach-naar-de-trainer-volstond-niet/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "8d1faaed7828",
-   "t": "SPARFEL BRILLA A NAMUR: QUARTO POSTO E PODIO SFIORATO IN COPPA DEL MONDO",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T17:02:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/27/1798391035/ciclismo-ciclocross-coppa-del-mondo-aubin-sparfel-decathlon-cma-cgm",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "d3d726f2be18",
-   "t": "‘It's even more fun if you can compete to win’ - Wout van Aert on ending nearly two-year cyclo-cross win drought at Namur World Cup",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:54:33.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "38095ed26db9",
-   "t": "Tibor Del Grosso heeft Michael Vanthourenhout bijna te pakken in Wereldbeker veldrijden",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:51:56.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/tibor-del-grosso-heeft-michael-vanthourenhout-bijna-te-pakken-in-wereldbeker-veldrijden/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "6f81a22f67b1",
-   "t": "Wout van Aert vreesde even voor zijn knie na pijnlijke schuiver in Namen",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:39:15.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/wout-van-aert-vreesde-even-voor-zijn-knie-na-pijnlijke-schuiver-op-schuine-kant/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "029b0be5d23b",
-   "t": "Namur Masterclass Lands First Cross Win in 2 Years for Van Aert",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:38:12.000Z",
-   "sources": [
-    {
-     "n": "Velo",
-     "u": "https://velo.outsideonline.com/cyclocross/cyclocross-racing/namur-masterclass-van-aert/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "a80acaaf5236",
-   "t": "VAN AERT. «SENSAZIONE BELLISSIMA, IL CALORE DEL PUBBLICO MI HA FATTO VOLARE»",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:34:00.000Z",
-   "sources": [
-    {
-     "n": "TuttoBiciWeb",
-     "u": "https://www.tuttobiciweb.it/article/2026/12/27/1798389649/wout-van-aert-coppa-del-mondo-ciclocross-namur-vittoria",
-     "l": "it"
-    }
-   ]
-  },
-  {
-   "id": "0ec44d4e87cd",
-   "t": "‘It was already a really long streak, so I can just be happy’ - Sara Carasola as five-race World Cup-winning run ends at Namur",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:31:42.000Z",
-   "sources": [
-    {
-     "n": "Cyclingnews",
-     "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/it-was-already-a-really-long-streak-so-i-can-just-be-happy-sara-carasola-as-five-race-world-cup-winning-run-ends-at-namur/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "cbe8b13b00ea",
-   "t": "Brand efter sjette triumf: Føles som hjemmebane",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:30:00.000Z",
-   "sources": [
-    {
-     "n": "Feltet.dk",
-     "u": "https://feltet.dk/cross/brand-efter-sjette-triumf-foeles-som-hjemmebane/11395600",
-     "l": "da"
-    }
-   ]
-  },
-  {
-   "id": "22b4d1ecf570",
-   "t": "Brand and Van Aert triumph at World Cup Namur's famed Citadel",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:27:59.000Z",
-   "sources": [
-    {
-     "n": "Escape Collective",
-     "u": "https://escapecollective.com/brand-and-van-aert-triumph-at-world-cup-namurs-famed-citadel/",
-     "l": "en"
-    }
-   ]
-  },
-  {
-   "id": "25ad3fdb440b",
-   "t": "Het bloed kruipt waar het niet gaan kan: Mathieu van der Poel werkt gravelrit van dik 200 kilometer af",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:24:00.000Z",
-   "sources": [
-    {
-     "n": "HLN Wielrennen",
-     "u": "https://www.hln.be/wielrennen/het-bloed-kruipt-waar-het-niet-gaan-kan-mathieu-van-der-poel-werkt-gravelrit-van-dik-200-kilometer-af~a98ef736/",
-     "l": "nl"
-    }
-   ]
-  },
-  {
-   "id": "c043dafb0d5b",
-   "t": "Tibor Del Grosso doet met 'slechte benen' zeer goede zaken in Wereldbeker Namen",
-   "s": "",
-   "c": "other",
-   "date": "2026-12-27T16:21:37.000Z",
-   "sources": [
-    {
-     "n": "Wielerflits",
-     "u": "https://www.wielerflits.nl/nieuws/tibor-del-grosso-doet-met-slechte-benen-zeer-goede-zaken-in-wereldbeker-namen/",
      "l": "nl"
     }
    ]
